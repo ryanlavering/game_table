@@ -2,7 +2,7 @@ import {chromium} from '/home/ryan/code/pretty_dice/node_modules/@playwright/tes
 const b = await chromium.launch(); const p = await b.newPage(); await p.goto('http://localhost:8130/index.html')
 const r = await p.evaluate(async () => {
   const {drawQR, decodeBlob} = await import('./src/qr.js'); const {parseInvite} = await import('./src/table.js')
-  const url = location.origin + '/index.html#TBL1.' + btoa(JSON.stringify({l: 'x'.repeat(22), p: 'y'.repeat(22), a: 'ryanlavering/table-spike'})).replace(/=+$/, '')
+  const url = location.origin + '/index.html#TBL1.' + btoa(JSON.stringify({l: 'x'.repeat(22), p: 'y'.repeat(22), a: 'ryanlavering/game_table'})).replace(/=+$/, '')
   const out = []
   for (const px of [300, 120]) { // 120px ≈ a small/low-res screenshot
     const c = document.createElement('canvas'); drawQR(c, url, px)

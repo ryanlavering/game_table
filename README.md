@@ -1,4 +1,4 @@
-# table-spike
+# game_table
 
 Serverless "table" for multi-device play. Standalone spike with a stand-in game (highest die).
 

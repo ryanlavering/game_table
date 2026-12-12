@@ -16,8 +16,8 @@ const $ = (tag, props = {}, ...kids) => {
 export function mountTable({root, appId, game, renderGame, base = location.origin + location.pathname}) {
   const table = new Table({appId, game, base})
   const modals = []
-  let nameVal = (() => { try { return localStorage.getItem('table-spike/name') || '' } catch { return '' } })()
-  const saveName = n => { nameVal = n; try { localStorage.setItem('table-spike/name', n) } catch {} }
+  let nameVal = (() => { try { return localStorage.getItem('game_table/name') || '' } catch { return '' } })()
+  const saveName = n => { nameVal = n; try { localStorage.setItem('game_table/name', n) } catch {} }
 
   // ---- modal helper ----
   function modal(content, {onClose} = {}) {

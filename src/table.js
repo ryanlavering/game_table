@@ -23,7 +23,7 @@ export function parseInvite(text) {
 }
 
 export class Table {
-  constructor({appId, base = '', game, storage = globalThis.localStorage, key = 'table-spike/v1', lobbyTtlMs = 15 * 60e3}) {
+  constructor({appId, base = '', game, storage = globalThis.localStorage, key = 'game_table/v1', lobbyTtlMs = 15 * 60e3}) {
     Object.assign(this, {appId, base, game, storage, key, lobbyTtlMs})
     this.h = {}
     this.ops = new Map(); this.lamport = 0

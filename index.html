@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Table spike: highest die</title>
+<title>Game table: highest die</title>
 <style>
 :root{color-scheme:dark;--bg:#14161a;--card:#1d2026;--line:#2d323b;--fg:#e8eaee;--mut:#9aa1ad;--acc:#6aa9ff;--ok:#5ad08a;--bad:#ff6b6b}
 *{box-sizing:border-box}
@@ -42,12 +42,12 @@ video.scan{width:100%;border-radius:10px;margin-top:8px;background:#000}
 </style>
 </head>
 <body>
-<main><h1>Table spike · highest die</h1><div id="app"></div></main>
+<main><h1>Game table · highest die</h1><div id="app"></div></main>
 <script type="module">
 import {mountTable} from './src/ui.js'
 import {game} from './src/game-highest-die.js'
 import {renderHighestDie} from './src/highest-die-panel.js'
-window.__table = mountTable({root: document.getElementById('app'), appId: 'ryanlavering/table-spike', game, renderGame: renderHighestDie})
+window.__table = mountTable({root: document.getElementById('app'), appId: 'ryanlavering/game_table', game, renderGame: renderHighestDie})
 </script>
 </body>
 </html>
